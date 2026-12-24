@@ -22,7 +22,7 @@ import pyreadr
 # ---------------------------------------------------------------------------
 OSF_NODE = "zyaqn"
 OSF_API = "https://api.osf.io/v2"
-OUTPUT_FILE = "homicide_data.csv"
+OUTPUT_FILE = Path(__file__).resolve().parents[1] / "data" / "homicide_data.csv"
  
  
 def fetch_rds_files(folder_name: str = "Data for R package") -> list[dict]:
